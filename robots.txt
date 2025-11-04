@@ -1,0 +1,152 @@
+# robots.txt - Portfolio Jean-claude Lugo
+# Game Designer UI/UX | Formateur Développeur Web | MODE 83
+# Tous les robots sont autorisés à explorer l'intégralité du site
+
+# ============================================
+# CONFIGURATION GÉNÉRALE
+# ============================================
+
+# Autorisation pour tous les robots
+User-agent: *
+Allow: /
+
+# ============================================
+# SITEMAP
+# ============================================
+# Indiquer l'emplacement du sitemap XML
+Sitemap: https://github.com/pythonman83//sitemap.xml
+
+# ============================================
+# ROBOTS MAJEURS - AUTORISATION EXPLICITE
+# ============================================
+
+# Google (Desktop & Mobile)
+User-agent: Googlebot
+Allow: /
+
+# Google Images
+User-agent: Googlebot-Image
+Allow: /
+
+# Google Vidéos
+User-agent: Googlebot-Video
+Allow: /
+
+# Microsoft Bing
+User-agent: Bingbot
+Allow: /
+
+# Yahoo / Verizon Media
+User-agent: Slurp
+Allow: /
+
+# DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# Baidu (Chine)
+User-agent: Baiduspider
+Allow: /
+
+# Yandex (Russie)
+User-agent: YandexBot
+Allow: /
+
+# Sogou (Chine)
+User-agent: Sogou
+Allow: /
+
+# Exalead
+User-agent: Exabot
+Allow: /
+
+# ============================================
+# ROBOTS RÉSEAUX SOCIAUX
+# ============================================
+
+# Facebook
+User-agent: facebookexternalhit
+Allow: /
+
+# Twitter
+User-agent: Twitterbot
+Allow: /
+
+# LinkedIn
+User-agent: LinkedInBot
+Allow: /
+
+# Pinterest
+User-agent: Pinterest
+Allow: /
+
+# Discord
+User-agent: Discordbot
+Allow: /
+
+# ============================================
+# ROBOTS D'ARCHIVAGE
+# ============================================
+
+# Internet Archive (Wayback Machine)
+User-agent: ia_archiver
+Allow: /
+
+# Archive.org
+User-agent: archive.org_bot
+Allow: /
+
+# ============================================
+# ROBOTS D'ANALYSE & SEO
+# ============================================
+
+# Screaming Frog SEO Spider
+User-agent: Screaming Frog SEO Spider
+Allow: /
+
+# Ahrefs Bot
+User-agent: AhrefsBot
+Allow: /
+
+# SEMrush Bot
+User-agent: SemrushBot
+Allow: /
+
+# Moz Dotbot
+User-agent: dotbot
+Allow: /
+
+# ============================================
+# OPTIMISATION
+# ============================================
+
+# Temps d'attente entre les requêtes (en secondes)
+# Réduit la charge serveur sans bloquer l'indexation
+Crawl-delay: 1
+
+# ============================================
+# NOTES IMPORTANTES
+# ============================================
+# 
+# 1. REMPLACER "votredomaine.com" par votre domaine réel
+#    Exemple : https://www.jeanclaudelugo.com/sitemap.xml
+#
+# 2. Ce fichier autorise tous les robots d'exploration
+#    Pour bloquer certains robots, utiliser : Disallow: /
+#
+# 3. Pour bloquer un répertoire spécifique :
+#    Disallow: /admin/
+#    Disallow: /private/
+#
+# 4. Tester la validité sur :
+#    - Google Search Console
+#    - https://www.google.com/webmasters/tools/robots-testing-tool
+#
+# 5. Placer ce fichier à la racine du site :
+#    https://github.com/pythonman83//robots.txt
+#
+# ============================================
+
+# Configuration optimale pour portfolio public
+# Dernière modification : Novembre 2025
+# Auteur : Jean-claude Lugo - MODE 83
